@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho Uninter</title>
+    <style>
+        body {
+            margin:0;
+        }
+
+        .container{
+            display:grid;
+        }
+
+        header{
+            grid-column-start: 1;
+            grid-column-end: 12;
+            background-color: #5f0808;
+        }
+
+        .menu{
+            grid-column-start: 6;
+            grid-column-end: 12;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        
+
+
+        .principal{
+            grid-column-start: 4;
+            grid-column-end: 12;
+            padding-left: 15px;
+            padding-right: 15px;
+            text-align: justify;
+        }
+
+        footer {
+            grid-column-start: 1;
+            grid-column-end: 12;
+            background-color: #5f0808;
+            color: white;
+            text-align: center;
+
+        }
+
+        ul{
+            list-style-type: none;
+            color: #5f0808;
+        }
+
+        a,
+        a:link{
+            text-decoration: none;
+            padding: 8px 16px;
+            border: solid #5f0808 1px;
+        }
+
+        li{
+            float:left;
+        }
+
+        a:hover{
+            background-color: #5f0808;
+            color: white;
+        }
+
+        @media only screen and (max-width: 767px){
+            .wrapper{
+                grid-column-start: 1;
+                grid-column-end: 1;
+            }
+        }
+
+        .principal {
+            grid-column-start: 1;
+            grid-column-end: 1;
+        }
+
+    </style>
+</head>
+<body>
+    <header class="container">
+        <h1 style="color: white; text-align: center;">Trabalho de Hugo Hélder Soldati Teixeira</h1>
+    </header>
+    <nav class="container menu">
+        <ul>
+            <li><a href="index.html"> Sobre mim</a></li>
+            <li><a href="Formacaoeducacional.html" class="button"> Formação educacional</a></li>
+            <li><a href="Portfolio.html"> Portifólio</a></li>
+            <li><a href="Contato.html"> Contato</a></li>
+        </ul>
+    </nav>
+    <div class="container wrapper">
+        <aside class="Hugo.webp">
+            <img src="Hugo.webp" width="100", height="100">
+            <div class="infos">
+                <p><strong>Sobre mim</strong></p>
+                <p>
+                    <strong>Data de Nascimento</strong>
+                    17/12/1983
+                </p>
+                <p>
+                    <strong>Moro na cidade de Juiz de Fora no estado de Minas gerais</strong>
+                </p>
+
+                <p>
+                    <strong>Estudo na faculdade Uninter no polo de Juiz de Fora - Minas Gerais</strong>
+                
+                </p>
+                
+            </div>
+        </aside>
+    </div>
+    <section class="principal">
+        <h1>
+           Hugo Hélder Soldati Teixeira
+        </h1>
+        <p>Gosto de estudar tecnologia da informação (ADS), estudo em uma ótima faculdade onde tem ótimos professores que explicam muito bem sobre a matéria</p>
+        <p>Gosto de Jogar Video Game, fazer exercicios fisicio como corrida e academia</p>
+        <p>Além disso gosto de cuidar de gatos, passaros gosto de música de  estilo Rock e Hip Hop</p>
+    </section>
+
+    <footer class="container">
+        <h1> Desenvolvido para fins educacionais </h1>
+    </footer>
+
+    
+</body>
+</html>

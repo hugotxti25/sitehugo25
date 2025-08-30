@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formação educacional</title>
+    <style>
+        body{
+            margin: 0;
+        }
+
+        .container{
+            display: grid;
+        }
+
+        header{
+            grid-column-start: 1;
+            grid-column-end: 12;
+            grid-row-start: 1;
+            grid-column-end: 1;
+        }
+
+        .menu{
+            grid-column-start: 6;
+            grid-column-end: 12;
+            grid-row-start: 1;
+            grid-row-end: 1;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .imagem_leo{
+            grid-column-start: 1;
+            grid-column-end: 3;
+        }
+
+        .principal{
+            grid-column-start: 4;
+            grid-column-end: 12;
+            padding-left: 15px;
+            padding-right: 15px;
+            text-align: justify;
+        }
+
+        header{
+            background-color: #5f0808;
+        }
+
+        ul{
+            list-style-type: none;
+            color: #5f0808;
+        }
+
+        a,
+        a:link{
+            text-decoration: none;
+            padding: 8px 16px;
+            border: solid #5f0808 1px;
+        }
+
+        li{
+            float: left;
+        }
+
+        a:hover {
+            background-color: #5f0808;
+            color: white;
+
+        }
+
+        footer{
+            grid-column-start: 1;
+            grid-column-end: 12;
+            grid-row-start: 1;
+            grid-row-end: 6;
+            background-color:#5f0808;
+            color: white;
+            text-align: center;
+        }
+
+        @media only screen and (max-width:767px){
+            .wrapper {
+                grid-column-start: 1;
+                grid-column-end: 1;
+            }
+        }
+
+        .imagem_leo{
+            grid-column-start: 1;
+            grid-column-end: 1;
+        }
+
+        .principal{
+            grid-column-start: 1;
+            grid-column-end: 1;
+        }
+    </style>
+</head>
+<body>
+    <header class="container">
+        <h1 style="color:white; text-align: center;">Biografia de Hugo Hélder Soldati Teixeira</h1>
+        <br>
+    </header>
+    <nav class="container menu">
+        <ul>
+            <li><a href="index.html"> Sobre mim</a></li>
+            <li><a href="Formacaoeducacional.html"> Formação educacional</a></li>
+            <li><a href="Portfolio.html"> Portifólio</a></li>
+            <li><a href="Contato.html"> Contato</a></li>
+        </ul>
+    </nav>
+    <div class="container" wrapper>
+        <aside class="Hugo.webp">
+            <img src="Hugo.webp", width="100", height="100">
+            <div class="Formacaoeducacional">
+                <p><strong>Inicio: </strong> Inicio dos estudos no ano de 2025</p>
+                <p><strong>Formação: </strong>Anasile e desenvolvimento de Sistema</p>
+                
+                
+                
+            </div>
+        </aside>
+    </div>
+    <sention class="principal">
+        <h2>
+           Hugo Hélder Soldati Teixeira - Formação Educacional
+        </h2>
+
+        <p>Tenho Curso de segurança do trabalho - Assinado na carteira de trabalho</p>
+        <p>Fiz curso de word basico </p>
+        <p></p>
+    </sention>
+    <footer class="container">
+        <h1>Desenvolvimente para fins educacionais</h1>
+    </footer>
+    
+</body>
+</html>
